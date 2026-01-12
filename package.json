@@ -1,0 +1,31 @@
+{
+  "name": "learn-npm",
+  "version": "1.0.0",
+  "description": "go-go-go",
+  "keywords": [
+    "programer-handal"
+  ],
+  "homepage": "https://github.com/ahmadAndika2011/learn-npm#readme",
+  "bugs": {
+    "url": "https://github.com/ahmadAndika2011/learn-npm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmadAndika2011/learn-npm.git"
+  },
+  "license": "ISC",
+  "author": "Andika-Pro",
+  "type": "module",
+  "exports": {
+    ".": "./app.js",
+    "./write": "./exportFile.js"
+  },
+  "scripts": {
+    "_note": "nama property start di bawah file nya bebas",
+    "start": "node exportFile.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
